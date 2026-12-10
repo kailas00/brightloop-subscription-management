@@ -6,7 +6,7 @@
 
 Plans, quotations, recurring invoices, taxes, discounts, payments, a self-service customer portal and revenue reports — in one app.
 
-Built for the **Odoo Hackathon**.
+
 
 ![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
